@@ -1,25 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 48" fill="none">
-  <!-- FORTUNE -->
-  <text x="0" y="30" font-family="'Georgia', 'Times New Roman', serif" font-size="17" font-weight="700" fill="#b0b8c8" letter-spacing="2.5">FORTUNE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 56" fill="none">
 
-  <!-- Forbes -->
-  <text x="118" y="30" font-family="'Georgia', 'Times New Roman', serif" font-size="17" font-style="italic" font-weight="700" fill="#b0b8c8" letter-spacing="1">Forbes</text>
+  <!-- FORTUNE — classic caps serif -->
+  <text x="0" y="34" font-family="'Georgia','Times New Roman',serif" font-size="20" font-weight="700" fill="#1a4b8c" letter-spacing="3">FORTUNE</text>
 
-  <!-- The Wall Street Journal -->
-  <text x="210" y="20" font-family="'Georgia', 'Times New Roman', serif" font-size="8" font-weight="700" fill="#b0b8c8" letter-spacing="1.5">THE WALL STREET</text>
-  <text x="210" y="34" font-family="'Georgia', 'Times New Roman', serif" font-size="8" font-weight="700" fill="#b0b8c8" letter-spacing="1.5">JOURNAL.</text>
+  <!-- Divider -->
+  <line x1="112" y1="10" x2="112" y2="46" stroke="#c5d5ea" stroke-width="1"/>
 
-  <!-- Financial Times -->
-  <rect x="330" y="8" width="68" height="28" rx="2" fill="#b0b8c8" opacity="0.15"/>
-  <text x="334" y="27" font-family="'Georgia', serif" font-size="13" font-weight="700" fill="#b0b8c8" letter-spacing="0.5">Financial</text>
-  <text x="334" y="39" font-family="'Arial', sans-serif" font-size="8" fill="#b0b8c8" letter-spacing="1">TIMES</text>
+  <!-- FORBES — italic serif -->
+  <text x="124" y="34" font-family="'Georgia','Times New Roman',serif" font-size="21" font-style="italic" font-weight="700" fill="#1a4b8c">Forbes</text>
 
-  <!-- The Economist -->
-  <text x="416" y="30" font-family="'Georgia', serif" font-size="13" font-style="italic" fill="#b0b8c8" letter-spacing="0.3">The Economist</text>
+  <!-- Divider -->
+  <line x1="210" y1="10" x2="210" y2="46" stroke="#c5d5ea" stroke-width="1"/>
+
+  <!-- WSJ — stacked small caps -->
+  <text x="222" y="22" font-family="'Georgia',serif" font-size="7.5" font-weight="700" fill="#1a4b8c" letter-spacing="1.8">THE WALL STREET</text>
+  <text x="222" y="36" font-family="'Georgia',serif" font-size="7.5" font-weight="700" fill="#1a4b8c" letter-spacing="1.8">JOURNAL.</text>
+
+  <!-- Divider -->
+  <line x1="358" y1="10" x2="358" y2="46" stroke="#c5d5ea" stroke-width="1"/>
+
+  <!-- WIRED — bold sans -->
+  <text x="370" y="36" font-family="'Arial','Helvetica',sans-serif" font-size="22" font-weight="900" fill="#1a4b8c" letter-spacing="-1">WIRED</text>
+
+  <!-- Divider -->
+  <line x1="455" y1="10" x2="455" y2="46" stroke="#c5d5ea" stroke-width="1"/>
+
+  <!-- TechCrunch — bold green-ish replaced with blue -->
+  <text x="467" y="35" font-family="'Arial','Helvetica',sans-serif" font-size="17" font-weight="800" fill="#1a4b8c">Tech</text>
+  <text x="509" y="35" font-family="'Arial','Helvetica',sans-serif" font-size="17" font-weight="400" fill="#1a4b8c">Crunch</text>
+
+  <!-- Divider -->
+  <line x1="590" y1="10" x2="590" y2="46" stroke="#c5d5ea" stroke-width="1"/>
 
   <!-- VentureBeat -->
-  <text x="540" y="30" font-family="'Arial', sans-serif" font-size="14" font-weight="700" fill="#b0b8c8" letter-spacing="0.5">Venture<tspan fill="#b0b8c8" font-weight="400">Beat</tspan></text>
+  <text x="602" y="35" font-family="'Arial','Helvetica',sans-serif" font-size="15" font-weight="700" fill="#1a4b8c">Venture</text>
+  <text x="668" y="35" font-family="'Arial','Helvetica',sans-serif" font-size="15" font-weight="400" fill="#1a4b8c">Beat</text>
 
-  <!-- TechCrunch -->
-  <text x="650" y="30" font-family="'Arial', sans-serif" font-size="14" font-weight="800" fill="#b0b8c8" letter-spacing="-0.5">TechCrunch</text>
+  <!-- Divider -->
+  <line x1="720" y1="10" x2="720" y2="46" stroke="#c5d5ea" stroke-width="1"/>
+
+  <!-- CNBC -->
+  <text x="732" y="36" font-family="'Arial','Helvetica',sans-serif" font-size="20" font-weight="900" fill="#1a4b8c" letter-spacing="1">CNBC</text>
+
 </svg>
