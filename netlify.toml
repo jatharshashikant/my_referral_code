@@ -1,0 +1,11 @@
+# Netlify configuration for static deployment
+# Deploy the contents of the /dist folder
+
+[build]
+  publish = "dist"
+
+# Redirect all paths to index.html (single page)
+[[redirects]]
+  from = "/*"
+  to   = "/index.html"
+  status = 200
