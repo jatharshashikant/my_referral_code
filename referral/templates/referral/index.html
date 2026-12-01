@@ -4,408 +4,352 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Earn $150 for every new Spectrum Internet customer you refer. No limits — the more you refer, the more you earn." />
-  <title>Earn $150 Per Referral — Spectrum Connect + Earn</title>
+  <meta name="description" content="Get $150 back when you sign up for internet. New customers only. Scan QR code or click link, stay active 60 days, receive $150 reward card automatically. No claim needed." />
+  <meta name="keywords" content="internet deal, $150 reward, referral link, internet sign up, new customer offer, internet promotion, QR code sign up, prepaid card reward" />
+  <meta name="author" content="Internet Deal Referral" />
+  <meta name="robots" content="index, follow" />
+  
+  <!-- Open Graph for social sharing -->
+  <meta property="og:title" content="Get $150 Back — Internet Sign-Up Deal" />
+  <meta property="og:description" content="New internet customers: sign up through this link and get a $150 reward card automatically after 60 days. Any plan qualifies." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="{% static 'referral/qr_code.png' %}" />
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Get $150 Back — Internet Sign-Up Deal" />
+  <meta name="twitter:description" content="Scan QR code or click link. Any internet plan qualifies. Reward sent automatically after 60 days." />
+  <meta name="twitter:image" content="{% static 'referral/qr_code.png' %}" />
+  
+  <!-- Canonical -->
+  <link rel="canonical" href="https://github.com/jatharshashikant/my_referral_code" />
+  
+  <title>Get $150 Back — Internet Referral Deal 2024</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{% static 'referral/style.css' %}" />
+  
+  <!-- JSON-LD Structured Data for Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Offer",
+    "name": "Get $150 Back — Internet Referral Deal",
+    "description": "New customers sign up for internet and receive $150 reward card automatically after 60 days",
+    "offerCount": "unlimited",
+    "url": "{{ referral_url }}",
+    "eligibleRegion": {
+      "@type": "Country",
+      "name": "US"
+    },
+    "priceCurrency": "USD",
+    "price": "150",
+    "priceValidUntil": "2025-12-31",
+    "availability": "https://schema.org/InStock",
+    "seller": {
+      "@type": "Organization",
+      "name": "Internet Provider"
+    },
+    "areaServed": "US",
+    "validFrom": "2024-01-01"
+  }
+  </script>
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Get $150 Back — Internet Sign-Up Deal",
+    "description": "New internet customers receive $150 reward card after 60 days of service",
+    "url": "{{ referral_url }}",
+    "mainEntity": {
+      "@type": "ReferralAction",
+      "object": {
+        "@type": "Service",
+        "name": "Internet Service",
+        "category": "Internet Provider"
+      }
+    }
+  }
+  </script>
 </head>
 <body>
 
-  <!-- ══════════════════════════════════
-       NAV
-  ══════════════════════════════════ -->
-  <nav class="nav" role="navigation" aria-label="Main navigation">
-    <div class="nav-inner container">
-
-      <a href="/" class="nav-brand" aria-label="Spectrum Connect + Earn home">
-        <img src="{% static 'referral/logo.svg' %}" alt="Spectrum Connect + Earn" class="nav-logo-img" />
-      </a>
-
-      <ul class="nav-links" id="nav-links" role="list">
+  <!-- ═══ NAV ═══ -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="nav-brand">
+        <span class="nav-icon">📡</span>
+        <span class="nav-name"><strong>Internet Deal</strong></span>
+      </div>
+      <ul class="nav-links" id="nav-links">
         <li><a href="#how">How it works</a></li>
-        <li><a href="#benefits">Benefits</a></li>
-        <li><a href="#calculator">Calculator</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
-
       <div class="nav-actions">
-        <a href="{{ referral_url }}" target="_blank" rel="noopener" class="btn btn-nav" data-referral-url>Get started</a>
-        <button class="nav-hamburger" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
-            <line x1="3" y1="6" x2="21" y2="6"/>
-            <line x1="3" y1="12" x2="21" y2="12"/>
-            <line x1="3" y1="18" x2="21" y2="18"/>
-          </svg>
+        <a href="{{ referral_url }}" target="_blank" rel="noopener" class="btn btn-nav" data-referral-url>Claim $150</a>
+        <button class="hamburger" id="nav-toggle" aria-expanded="false" aria-label="Menu">
+          <span></span><span></span><span></span>
         </button>
       </div>
-
     </div>
   </nav>
 
-  <!-- ══════════════════════════════════
-       HERO
-  ══════════════════════════════════ -->
-  <section class="hero" aria-labelledby="hero-heading">
-    <div class="hero-art hero-art-left" aria-hidden="true">
-      <img src="{% static 'referral/hero-left.svg' %}" alt="" />
-    </div>
+  <!-- ═══ HERO ═══ -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"
+         style="background-image:url('{% static 'referral/hero-bg.jpg' %}')"></div>
 
-    <div class="hero-center">
-      <div class="hero-badge reveal">
-        <span class="badge-dot"></span>
-        Referral Program — Active
-      </div>
-      <h1 class="hero-headline reveal" id="hero-heading">
-        Earn <span class="hero-amt">$150</span><br>for every referral
-      </h1>
-      <p class="hero-sub reveal">
-        Share your link. When a friend signs up for Spectrum Internet® and stays active 60 days, $150 is yours — no cap, no paperwork.
-      </p>
-      <div class="hero-cta-wrap reveal">
-        <a href="{{ referral_url }}" target="_blank" rel="noopener"
-           class="btn btn-hero" data-referral-url>
-          GET MY REFERRAL LINK
-        </a>
-        <p class="hero-fine">Free to join · Any Spectrum Internet® tier qualifies</p>
-      </div>
-    </div>
+    <div class="container hero-inner">
 
-    <div class="hero-art hero-art-right" aria-hidden="true">
-      <img src="{% static 'referral/hero-right.svg' %}" alt="" />
-    </div>
-
-    <!-- floating cards -->
-    <div class="hero-float hero-float-left reveal">
-      <div class="float-card">
-        <span class="float-emoji">💳</span>
-        <div>
-          <strong>$150 reward</strong>
-          <span>Virtual Mastercard®</span>
+      <div class="hero-text">
+        <div class="hero-pill reveal">
+          <span class="pill-dot"></span> Limited-time offer
+        </div>
+        <h1 class="hero-h1 reveal">
+          Sign up for internet<br>
+          <span class="hero-reward">get $150 referral reward back</span>
+        </h1>
+        <p class="hero-p reveal">
+          New customers only. Sign up through this link, stay active for 60 days, and a $150 reward card is yours — sent automatically, no claim needed.
+        </p>
+        <div class="hero-bullets reveal">
+          <div class="bullet"><span class="bullet-check">✓</span> Any speed plan qualifies</div>
+          <div class="bullet"><span class="bullet-check">✓</span> Reward sent automatically</div>
+          <div class="bullet"><span class="bullet-check">✓</span> New customers only</div>
+        </div>
+        <div class="hero-cta reveal">
+          <a href="{{ referral_url }}" target="_blank" rel="noopener"
+             class="btn btn-hero" data-referral-url>Claim my $150 →</a>
         </div>
       </div>
-    </div>
-    <div class="hero-float hero-float-right reveal">
-      <div class="float-card">
-        <span class="float-emoji">✅</span>
-        <div>
-          <strong>No referral cap</strong>
-          <span>Earn without limits</span>
+
+      <!-- QR code — your image, clean, no decoration -->
+      <div class="hero-qr reveal">
+        <div class="qr-card">
+          <p class="qr-card-top">Scan to sign up instantly</p>
+          <img src="{% static 'referral/qr_code.png' %}"
+               alt="Scan QR code to claim your $150 internet deal"
+               class="qr-clean-img" />
+          <p class="qr-card-bottom">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+              <rect x="5" y="2" width="14" height="20" rx="2"/>
+              <line x1="12" y1="17" x2="12.01" y2="17"/>
+            </svg>
+            Point your phone camera at this code
+          </p>
+          <div class="qr-divider"></div>
+          <div class="qr-or-row">
+            <span class="qr-or-text">or use the link</span>
+          </div>
+          <div class="qr-copy-row">
+            <input id="referral-link-input" type="text" readonly
+                   value="{{ referral_url }}" aria-label="Sign-up link" />
+            <button id="copy-btn" class="btn-inline-copy" title="Copy link" type="button">
+              <svg viewBox="0 0 20 20" fill="currentColor" width="15" height="15">
+                <path d="M8 3a1 1 0 011-1h2a1 1 0 110 2H9a1 1 0 01-1-1z"/>
+                <path d="M6 3a2 2 0 00-2 2v11a2 2 0 002 2h8a2 2 0 002-2V5a2 2 0 00-2-2 3 3 0 01-3 3H9a3 3 0 01-3-3z"/>
+              </svg>
+            </button>
+          </div>
+          <a href="{{ referral_url }}" target="_blank" rel="noopener"
+             class="btn btn-qr-claim" data-referral-url>Open sign-up page →</a>
         </div>
       </div>
-    </div>
 
+    </div>
   </section>
 
-  <!-- ══════════════════════════════════
-       PRESS BAR
-  ══════════════════════════════════ -->
-  <div class="press-bar" aria-label="As featured in">
-    <div class="container press-inner">
-      <span class="press-label">As seen in</span>
-      <div class="press-track-wrap">
-        <div class="press-track">
-          <img src="{% static 'referral/press-logos.svg' %}" alt="Fortune, Forbes, WSJ, WIRED, TechCrunch, VentureBeat, CNBC" class="press-svg" />
-          <!-- duplicate for seamless scroll -->
-          <img src="{% static 'referral/press-logos.svg' %}" alt="" aria-hidden="true" class="press-svg" />
-        </div>
+  <!-- ═══ STATS STRIP ═══ -->
+  <div class="stats-strip">
+    <div class="container stats-inner">
+      <div class="stat-item reveal">
+        <strong data-counter="150" data-prefix="$">$0</strong>
+        <span>reward card</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item reveal">
+        <strong data-counter="60" data-suffix=" days">0</strong>
+        <span>to qualify</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item reveal">
+        <strong>Any plan</strong>
+        <span>speed tier works</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item reveal">
+        <strong>Auto</strong>
+        <span>no claim needed</span>
       </div>
     </div>
   </div>
 
-  <!-- ══════════════════════════════════
-       STATS BAND
-  ══════════════════════════════════ -->
-  <section class="stats-band" aria-label="Program statistics">
-    <div class="container stats-inner">
-      <div class="stat reveal">
-        <span class="stat-num" data-counter="150" data-prefix="$">$0</span>
-        <span class="stat-label">per referral reward</span>
-      </div>
-      <div class="stat-rule"></div>
-      <div class="stat reveal">
-        <span class="stat-num" data-counter="inf">∞</span>
-        <span class="stat-label">no referral cap</span>
-      </div>
-      <div class="stat-rule"></div>
-      <div class="stat reveal">
-        <span class="stat-num" data-counter="60" data-suffix=" days">0 days</span>
-        <span class="stat-label">to qualify</span>
-      </div>
-      <div class="stat-rule"></div>
-      <div class="stat reveal">
-        <span class="stat-num" data-counter="100" data-suffix="%">0%</span>
-        <span class="stat-label">online & paperless</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════════════════════════
-       HOW IT WORKS
-  ══════════════════════════════════ -->
-  <section class="section how-section" id="how" aria-labelledby="how-heading">
+  <!-- ═══ HOW IT WORKS ═══ -->
+  <section class="section" id="how">
     <div class="container">
       <p class="eyebrow reveal">Simple process</p>
-      <h2 class="section-h2 reveal" id="how-heading">How it works</h2>
-      <div class="steps-row">
+      <h2 class="section-h2 reveal">How to claim your $150 internet referral reward</h2>
 
-        <div class="step-card reveal" style="--delay:.05s">
-          <div class="step-num">01</div>
-          <div class="step-icon">
-            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#fff0f7" stroke="#ff0083" stroke-width="1.5"/><path d="M16 24l5 5 11-10" stroke="#ff0083" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="steps">
+
+        <div class="step reveal" style="--d:.0s">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <h3>Scan the QR code or click the link</h3>
+            <p>Open your phone camera and point it at the QR code above, or tap the button. You'll go straight to the sign-up page.</p>
           </div>
-          <h3>Share your link</h3>
-          <p>Send your unique referral link to anyone looking for home internet — text, email, social, any way you like.</p>
         </div>
 
-        <div class="step-connector reveal" style="--delay:.1s" aria-hidden="true">
-          <svg viewBox="0 0 48 24" fill="none"><path d="M4 12 C16 12 32 12 44 12" stroke="#ff0083" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M38 6l6 6-6 6" stroke="#ff0083" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-
-        <div class="step-card reveal" style="--delay:.15s">
-          <div class="step-num">02</div>
-          <div class="step-icon">
-            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#fff0f7" stroke="#ff0083" stroke-width="1.5"/><rect x="16" y="13" width="16" height="22" rx="2" stroke="#ff0083" stroke-width="2"/><line x1="20" y1="19" x2="28" y2="19" stroke="#ff0083" stroke-width="1.5" stroke-linecap="round"/><line x1="20" y1="23" x2="28" y2="23" stroke="#ff0083" stroke-width="1.5" stroke-linecap="round"/><line x1="20" y1="27" x2="25" y2="27" stroke="#ff0083" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <div class="step reveal" style="--d:.08s">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <h3>Choose an internet plan</h3>
+            <p>Pick whichever speed plan works for your household. All available plans qualify for the $150 reward — no specific tier required.</p>
           </div>
-          <h3>They sign up</h3>
-          <p>Your friend signs up for any Spectrum Internet® plan. Any speed tier qualifies — they choose what fits them.</p>
         </div>
 
-        <div class="step-connector reveal" style="--delay:.2s" aria-hidden="true">
-          <svg viewBox="0 0 48 24" fill="none"><path d="M4 12 C16 12 32 12 44 12" stroke="#ff0083" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M38 6l6 6-6 6" stroke="#ff0083" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-
-        <div class="step-card reveal" style="--delay:.25s">
-          <div class="step-num">03</div>
-          <div class="step-icon">
-            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#fff0f7" stroke="#ff0083" stroke-width="1.5"/><rect x="13" y="15" width="22" height="20" rx="2" stroke="#ff0083" stroke-width="2"/><line x1="13" y1="21" x2="35" y2="21" stroke="#ff0083" stroke-width="1.5"/><line x1="19" y1="15" x2="19" y2="11" stroke="#ff0083" stroke-width="2" stroke-linecap="round"/><line x1="29" y1="15" x2="29" y2="11" stroke="#ff0083" stroke-width="2" stroke-linecap="round"/><text x="18" y="33" font-size="9" fill="#ff0083" font-weight="700" font-family="Inter,sans-serif">60d</text></svg>
+        <div class="step reveal" style="--d:.16s">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <h3>Stay active for 60 days</h3>
+            <p>Keep your service active and make your first payment. That's the only requirement — 60 days and you're done.</p>
           </div>
-          <h3>Stay active 60 days</h3>
-          <p>They remain an active Spectrum subscriber for 60 days and make their first payment — that's all it takes.</p>
         </div>
 
-        <div class="step-connector reveal" style="--delay:.3s" aria-hidden="true">
-          <svg viewBox="0 0 48 24" fill="none"><path d="M4 12 C16 12 32 12 44 12" stroke="#ff0083" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M38 6l6 6-6 6" stroke="#ff0083" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-
-        <div class="step-card reveal" style="--delay:.35s">
-          <div class="step-num">04</div>
-          <div class="step-icon">
-            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" fill="#fff0f7" stroke="#ff0083" stroke-width="1.5"/><rect x="11" y="17" width="26" height="17" rx="3" stroke="#ff0083" stroke-width="2"/><line x1="11" y1="22" x2="37" y2="22" stroke="#ff0083" stroke-width="1.5"/><line x1="17" y1="27" x2="23" y2="27" stroke="#ff0083" stroke-width="2" stroke-linecap="round"/></svg>
+        <div class="step reveal" style="--d:.24s">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <h3>Receive your $150 reward card</h3>
+            <p>A $150 virtual reward card is sent to you automatically. No form, no phone call, no waiting.</p>
           </div>
-          <h3>You earn $150</h3>
-          <p>A $150 virtual prepaid Mastercard® is sent straight to you. Refer another friend — the cycle has no end.</p>
         </div>
 
       </div>
     </div>
   </section>
 
-  <!-- ══════════════════════════════════
-       BENEFITS
-  ══════════════════════════════════ -->
-  <section class="section benefits-section" id="benefits" aria-labelledby="benefits-heading">
-    <div class="container">
-      <p class="eyebrow reveal">Why it's worth it</p>
-      <h2 class="section-h2 reveal" id="benefits-heading">Everything included</h2>
-      <div class="benefits-grid">
+  <!-- ═══ SHARE / QR ═══ -->
+  <section class="section section-alt">
+    <div class="container share-wrap">
 
-        <div class="benefit-card glass-card reveal" style="--delay:.05s">
-          <div class="benefit-icon" style="--icon-bg:#fff0f7">💳</div>
-          <h3>Virtual Prepaid Mastercard®</h3>
-          <p>Your reward arrives as a virtual card, spendable anywhere Mastercard is accepted online — instantly usable.</p>
-          <div class="benefit-tag">Reward type</div>
-        </div>
+      <div class="share-left">
+        <p class="eyebrow reveal">Share this deal</p>
+        <h2 class="section-h2 reveal">Know someone who needs internet?</h2>
+        <p class="section-sub reveal">Send them this link — they get the same $150 deal when they sign up.</p>
 
-        <div class="benefit-card glass-card reveal" style="--delay:.1s">
-          <div class="benefit-icon" style="--icon-bg:#f0fff8">♾️</div>
-          <h3>No referral limit</h3>
-          <p>Refer one person or one hundred. There is absolutely no cap on how many $150 rewards you can earn.</p>
-          <div class="benefit-tag">Unlimited</div>
-        </div>
-
-        <div class="benefit-card glass-card reveal" style="--delay:.15s">
-          <div class="benefit-icon" style="--icon-bg:#f0f4ff">🌐</div>
-          <h3>All speeds qualify</h3>
-          <p>Any Spectrum Internet® plan counts, so your referral can pick whatever speed fits their household budget.</p>
-          <div class="benefit-tag">All tiers</div>
-        </div>
-
-        <div class="benefit-card glass-card reveal" style="--delay:.2s">
-          <div class="benefit-icon" style="--icon-bg:#fffbf0">⚡</div>
-          <h3>Automatic payout</h3>
-          <p>No manual claim required. Your reward issues automatically 60 days after activation and first payment.</p>
-          <div class="benefit-tag">Auto-issued</div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════════════════════════
-       REWARD CALCULATOR
-  ══════════════════════════════════ -->
-  <section class="section calculator-section" id="calculator" aria-labelledby="calc-heading">
-    <div class="container">
-      <p class="eyebrow reveal">See your potential</p>
-      <h2 class="section-h2 reveal" id="calc-heading">Referral calculator</h2>
-      <div class="calc-card glass-card reveal">
-        <div class="calc-left">
-          <label for="referral-count" class="calc-label">
-            How many friends could you refer?
-            <span class="calc-count-display" id="calc-display">5</span> people
-          </label>
-          <input type="range" id="referral-count" class="calc-slider"
-                 min="1" max="50" value="5" step="1"
-                 aria-valuemin="1" aria-valuemax="50" aria-valuenow="5"
-                 style="--fill:8%"/>
-          <div class="calc-ticks">
-            <span>1</span><span>10</span><span>20</span><span>30</span><span>40</span><span>50</span>
-          </div>
-        </div>
-        <div class="calc-right">
-          <p class="calc-result-label">You could earn</p>
-          <p class="calc-result-total" id="calc-total">$750</p>
-          <p class="calc-result-sub">in virtual prepaid Mastercard® rewards</p>
-          <a href="{{ referral_url }}" target="_blank" rel="noopener"
-             class="btn btn-cta" data-referral-url>Start earning →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════════════════════════
-       QR + COPY LINK
-  ══════════════════════════════════ -->
-  <section class="section cta-split">
-    <div class="container cta-inner">
-      <div class="cta-text">
-        <p class="eyebrow reveal">Your referral link</p>
-        <h2 class="cta-h2 reveal">Share it your way</h2>
-        <p class="cta-body reveal">
-          Copy the link below and send it anywhere — text, email, WhatsApp, social media. Every qualifying sign-up puts $150 in your pocket.
-        </p>
-
-        <!-- Link copy box -->
         <div class="copy-box reveal">
-          <span class="copy-box-label">YOUR REFERRAL LINK</span>
+          <label class="copy-label">DEAL LINK</label>
           <div class="copy-row">
-            <input id="referral-link-input" type="text" readonly
-                   value="{{ referral_url }}" aria-label="Your referral link" />
-            <button id="copy-btn" class="btn btn-copy" type="button">
-              <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16">
+            <input id="referral-link-input-2" type="text" readonly value="{{ referral_url }}" />
+            <button id="copy-btn-2" class="btn btn-copy" type="button">
+              <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14">
                 <path d="M8 3a1 1 0 011-1h2a1 1 0 110 2H9a1 1 0 01-1-1z"/>
                 <path d="M6 3a2 2 0 00-2 2v11a2 2 0 002 2h8a2 2 0 002-2V5a2 2 0 00-2-2 3 3 0 01-3 3H9a3 3 0 01-3-3z"/>
               </svg>
-              Copy link
+              Copy
             </button>
           </div>
         </div>
 
-        <div class="cta-share-row reveal">
-          <p class="cta-share-label">Share directly:</p>
-          <a href="https://wa.me/?text=Use%20my%20Spectrum%20referral%20link%20to%20get%20internet%3A%20{{ referral_url }}"
-             target="_blank" rel="noopener" class="share-btn share-whatsapp" aria-label="Share on WhatsApp">
+        <div class="share-btns reveal">
+          <a href="https://wa.me/?text=Get%20%24150%20back%20when%20you%20sign%20up%20for%20internet%3A%20{{ referral_url }}"
+             target="_blank" rel="noopener" class="share-btn whatsapp">
             <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.989.574 3.842 1.565 5.408L2 22l4.735-1.542A9.956 9.956 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.182a8.183 8.183 0 01-4.164-1.138l-.299-.178-3.1 1.009 1.028-3.001-.194-.308A8.182 8.182 0 1120.182 12 8.192 8.192 0 0112 20.182z"/></svg>
             WhatsApp
           </a>
-          <a href="mailto:?subject=Get%20Spectrum%20Internet%20with%20my%20referral&body=Use%20my%20link%20to%20sign%20up%3A%20{{ referral_url }}"
-             class="share-btn share-email" aria-label="Share via Email">
+          <a href="mailto:?subject=Get%20%24150%20back%20with%20this%20internet%20deal&body=Use%20this%20link%20to%20sign%20up%20and%20get%20%24150%20back%3A%20{{ referral_url }}"
+             class="share-btn email">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
             Email
           </a>
-          <a href="sms:?body=Use%20my%20Spectrum%20referral%20link%3A%20{{ referral_url }}"
-             class="share-btn share-sms" aria-label="Share via SMS">
+          <a href="sms:?body=Get%20%24150%20back%20when%20you%20sign%20up%20for%20internet%3A%20{{ referral_url }}"
+             class="share-btn sms">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
             Text
           </a>
         </div>
-
       </div>
 
-      <div class="cta-qr reveal">
-        <div class="qr-frame glass-card">
-          <div class="qr-label-top">Scan to sign up</div>
-          <img src="{% static 'referral/qr_code.png' %}" alt="Scan QR code to open referral link on mobile" class="qr-img" />
-          <p class="qr-hint">Point your phone camera here</p>
-        </div>
+      <!-- QR — just your image, no border or frame -->
+      <div class="share-qr reveal">
+        <img src="{% static 'referral/qr_code.png' %}"
+             alt="QR code for internet sign-up deal"
+             class="share-qr-img" />
+        <p class="share-qr-caption">Scan to open on your phone</p>
       </div>
 
     </div>
   </section>
 
-  <!-- ══════════════════════════════════
-       FAQ
-  ══════════════════════════════════ -->
-  <section class="section faq-section" id="faq" aria-labelledby="faq-heading">
+  <!-- ═══ FAQ ═══ -->
+  <section class="section" id="faq">
     <div class="container">
-      <p class="eyebrow reveal">Got questions?</p>
-      <h2 class="section-h2 reveal" id="faq-heading">Common questions</h2>
-      <div class="faq-list" role="list">
+      <p class="eyebrow reveal">Questions?</p>
+      <h2 class="section-h2 reveal">About this deal</h2>
+      <div class="faq-list">
 
-        <details class="faq-item reveal" style="--delay:.05s">
-          <summary>Who can refer new customers?</summary>
-          <p>Eligible employees participating in the Spectrum Connect + Earn program can refer new residential Spectrum Internet® customers.</p>
+        <details class="faq-item reveal" style="--d:.0s">
+          <summary>Who qualifies for the $150 reward?</summary>
+          <p>New residential internet customers signing up for the first time through this link. The reward is applied automatically once you meet the 60-day requirement.</p>
         </details>
 
-        <details class="faq-item reveal" style="--delay:.1s">
-          <summary>What counts as a qualifying referral?</summary>
-          <p>The referred customer must sign up for any Spectrum Internet® tier, remain an active subscriber for 60 consecutive days, and make at least one full payment.</p>
+        <details class="faq-item reveal" style="--d:.08s">
+          <summary>Do I need to pick a specific plan?</summary>
+          <p>No — any available internet speed plan qualifies. Choose what fits your household and budget; the $150 reward applies regardless of which plan you select.</p>
         </details>
 
-        <details class="faq-item reveal" style="--delay:.15s">
-          <summary>Is there a cap on how many I can refer?</summary>
-          <p>No limit whatsoever. Every qualifying household earns you a $150 virtual prepaid Mastercard®. Refer 50 people, earn $7,500.</p>
+        <details class="faq-item reveal" style="--d:.16s">
+          <summary>How do I use the QR code?</summary>
+          <p>Open your phone's default camera app, point it at the QR code, and tap the link that appears on screen. No app download needed — takes about 10 seconds.</p>
         </details>
 
-        <details class="faq-item reveal" style="--delay:.2s">
-          <summary>When do I receive my reward?</summary>
-          <p>Your $150 issues automatically 60 days after the referred customer's activation and first payment confirmation. No manual claim needed.</p>
+        <details class="faq-item reveal" style="--d:.24s">
+          <summary>When do I receive my $150?</summary>
+          <p>Your reward card is issued automatically 60 days after your activation date and first payment. No form to submit, no call to make.</p>
         </details>
 
-        <details class="faq-item reveal" style="--delay:.25s">
-          <summary>Do all Spectrum Internet® speeds qualify?</summary>
-          <p>Yes — any speed tier qualifies. Your referral can choose whichever Spectrum Internet® plan fits their household and budget.</p>
-        </details>
-
-        <details class="faq-item reveal" style="--delay:.3s">
-          <summary>How do I track my referrals?</summary>
-          <p>Log into the Spectrum Connect + Earn portal with your employee credentials to see real-time status on pending and paid referrals.</p>
+        <details class="faq-item reveal" style="--d:.32s">
+          <summary>Where can I spend the $150 reward card?</summary>
+          <p>The reward is a virtual prepaid card accepted online at millions of merchants — groceries, streaming, Amazon, gas, restaurants, bill payments and more.</p>
         </details>
 
       </div>
     </div>
   </section>
 
-  <!-- ══════════════════════════════════
-       FOOTER
-  ══════════════════════════════════ -->
+  <!-- ═══ BOTTOM CTA STRIP ═══ -->
+  <section class="cta-strip">
+    <div class="container cta-strip-inner">
+      <div class="cta-strip-left">
+        <h2>Ready to claim your $150?</h2>
+        <p>Scan the QR code or click the button — takes under 5 minutes.</p>
+      </div>
+      <div class="cta-strip-right">
+        <img src="{% static 'referral/qr_code.png' %}" alt="QR code" class="cta-qr-mini" />
+        <a href="{{ referral_url }}" target="_blank" rel="noopener"
+           class="btn btn-cta-strip" data-referral-url>Claim $150 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="footer-top">
-        <img src="{% static 'referral/logo.svg' %}" alt="Spectrum Connect + Earn" class="footer-logo-img" />
-        <nav class="footer-links" aria-label="Footer navigation">
-          <a href="#how">How it works</a>
-          <a href="#benefits">Benefits</a>
-          <a href="#calculator">Calculator</a>
-          <a href="#faq">FAQ</a>
-          <a href="{{ referral_url }}" target="_blank" rel="noopener" data-referral-url>Get started</a>
-        </nav>
-      </div>
-      <div class="footer-bottom">
-        <p class="footer-legal">
-          Spectrum Internet® is a registered trademark of Charter Communications. Referral rewards are subject to program terms and eligibility requirements. $150 virtual prepaid Mastercard® issued after 60-day active period and first payment. No purchase necessary to participate.
-        </p>
-        <p class="footer-copy">© 2026 Spectrum Connect + Earn. All rights reserved.</p>
-      </div>
+      <p class="footer-brand">📡 <strong>Internet Deal</strong></p>
+      <nav class="footer-nav">
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a href="{{ referral_url }}" target="_blank" rel="noopener" data-referral-url>Claim deal</a>
+      </nav>
+      <p class="footer-legal">
+        $150 reward card issued after 60 days of active service and first payment. New residential customers only.
+        Subject to availability and program terms. This is a referral promotion — visit the sign-up page for full offer details and eligibility requirements.
+      </p>
     </div>
   </footer>
 
-  <!-- Toast notification -->
-  <div id="copy-toast" class="toast" role="status" aria-live="polite">
-    ✅ Link copied to clipboard!
-  </div>
-
+  <div id="copy-toast" class="toast" role="status" aria-live="polite">✅ Link copied!</div>
   <script src="{% static 'referral/app.js' %}"></script>
 </body>
 </html>
