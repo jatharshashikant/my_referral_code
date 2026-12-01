@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 48" fill="none">
+  <!-- FORTUNE -->
+  <text x="0" y="30" font-family="'Georgia', 'Times New Roman', serif" font-size="17" font-weight="700" fill="#b0b8c8" letter-spacing="2.5">FORTUNE</text>
+
+  <!-- Forbes -->
+  <text x="118" y="30" font-family="'Georgia', 'Times New Roman', serif" font-size="17" font-style="italic" font-weight="700" fill="#b0b8c8" letter-spacing="1">Forbes</text>
+
+  <!-- The Wall Street Journal -->
+  <text x="210" y="20" font-family="'Georgia', 'Times New Roman', serif" font-size="8" font-weight="700" fill="#b0b8c8" letter-spacing="1.5">THE WALL STREET</text>
+  <text x="210" y="34" font-family="'Georgia', 'Times New Roman', serif" font-size="8" font-weight="700" fill="#b0b8c8" letter-spacing="1.5">JOURNAL.</text>
+
+  <!-- Financial Times -->
+  <rect x="330" y="8" width="68" height="28" rx="2" fill="#b0b8c8" opacity="0.15"/>
+  <text x="334" y="27" font-family="'Georgia', serif" font-size="13" font-weight="700" fill="#b0b8c8" letter-spacing="0.5">Financial</text>
+  <text x="334" y="39" font-family="'Arial', sans-serif" font-size="8" fill="#b0b8c8" letter-spacing="1">TIMES</text>
+
+  <!-- The Economist -->
+  <text x="416" y="30" font-family="'Georgia', serif" font-size="13" font-style="italic" fill="#b0b8c8" letter-spacing="0.3">The Economist</text>
+
+  <!-- VentureBeat -->
+  <text x="540" y="30" font-family="'Arial', sans-serif" font-size="14" font-weight="700" fill="#b0b8c8" letter-spacing="0.5">Venture<tspan fill="#b0b8c8" font-weight="400">Beat</tspan></text>
+
+  <!-- TechCrunch -->
+  <text x="650" y="30" font-family="'Arial', sans-serif" font-size="14" font-weight="800" fill="#b0b8c8" letter-spacing="-0.5">TechCrunch</text>
+</svg>
