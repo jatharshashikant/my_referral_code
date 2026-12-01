@@ -7,145 +7,196 @@
   <meta name="description" content="Earn $150 for every new Spectrum Internet customer you refer. No limits — the more you refer, the more you earn." />
   <title>Earn $150 Per Referral — Spectrum Connect + Earn</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{% static 'referral/style.css' %}" />
 </head>
 <body>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container header-inner">
-      <div class="logo-area">
-        <span class="logo-icon">📡</span>
-        <span class="logo-text">Spectrum <span class="accent">Connect + Earn</span></span>
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="nav-logo">
+        <span class="nav-logo-icon">📡</span>
+        <span class="nav-logo-text">Spectrum <strong>Connect + Earn</strong></span>
       </div>
-      <a href="{{ referral_url }}" target="_blank" rel="noopener" class="btn btn-header">Sign Up Now</a>
+      <a href="{{ referral_url }}" target="_blank" rel="noopener" class="btn btn-nav">Get started</a>
     </div>
-  </header>
+  </nav>
 
   <!-- HERO -->
   <section class="hero">
     <div class="container hero-inner">
       <div class="hero-text">
-        <p class="hero-eyebrow">Referral Program</p>
-        <h1 class="hero-headline">Earn <span class="highlight">$150</span> for Every New Internet Customer You Refer</h1>
-        <p class="hero-sub">No caps. No complicated tiers. Just refer a friend, and collect your virtual prepaid Mastercard® once they're active for 60 days.</p>
-        <div class="hero-cta-group">
-          <a href="{{ referral_url }}" target="_blank" rel="noopener" class="btn btn-primary">Use My Referral Link →</a>
-          <p class="hero-cta-note">Free to sign up · Any internet speed qualifies</p>
-        </div>
+        <div class="hero-pill">💰 Referral Program</div>
+        <h1 class="hero-headline">
+          Get <span class="hero-highlight">$150</span><br>
+          for every referral
+        </h1>
+        <p class="hero-body">
+          Share your unique link. When a friend signs up for Spectrum Internet® and stays active 60 days, you earn $150 — no cap, no tiers, no fine print.
+        </p>
+        <a href="{{ referral_url }}" target="_blank" rel="noopener" class="btn btn-hero">
+          Claim your referral link &rarr;
+        </a>
+        <p class="hero-subtext">Free to participate &nbsp;·&nbsp; Any Spectrum Internet® tier qualifies</p>
       </div>
-      <div class="hero-card">
-        <div class="reward-badge">
-          <span class="reward-amount">$150</span>
-          <span class="reward-label">per referral</span>
+      <div class="hero-visual">
+        <div class="reward-card">
+          <p class="reward-card-label">Your reward</p>
+          <p class="reward-card-amount">$150</p>
+          <p class="reward-card-sub">Virtual Prepaid Mastercard®</p>
+          <div class="reward-card-divider"></div>
+          <div class="reward-card-row">
+            <span class="reward-card-tag">✓ No referral cap</span>
+          </div>
+          <div class="reward-card-row">
+            <span class="reward-card-tag">✓ Paid after 60-day activation</span>
+          </div>
+          <div class="reward-card-row">
+            <span class="reward-card-tag">✓ All speeds qualify</span>
+          </div>
         </div>
-        <p class="reward-sub">Virtual Prepaid Mastercard®</p>
       </div>
     </div>
   </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="container trust-inner">
+      <div class="trust-item">
+        <span class="trust-num">$150</span>
+        <span class="trust-label">per qualified referral</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-num">∞</span>
+        <span class="trust-label">no referral limit</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-num">60</span>
+        <span class="trust-label">days to qualify</span>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-num">100%</span>
+        <span class="trust-label">online, no paperwork</span>
+      </div>
+    </div>
+  </div>
 
   <!-- HOW IT WORKS -->
-  <section class="how-it-works">
+  <section class="steps-section">
     <div class="container">
-      <h2 class="section-title">How It Works</h2>
-      <div class="steps">
-        <div class="step">
-          <div class="step-num">1</div>
-          <h3>Share the Link</h3>
-          <p>Send your unique referral link to anyone looking for home internet service.</p>
+      <p class="section-eyebrow">Simple process</p>
+      <h2 class="section-heading">How it works</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-icon">🔗</div>
+          <h3 class="step-title">Share your link</h3>
+          <p class="step-body">Send your unique referral link to anyone who needs home internet.</p>
         </div>
-        <div class="step-arrow">→</div>
-        <div class="step">
-          <div class="step-num">2</div>
-          <h3>They Sign Up</h3>
-          <p>Your referral signs up for any tier of Spectrum Internet® — any speed works.</p>
+        <div class="step-connector"></div>
+        <div class="step-card">
+          <div class="step-icon">📝</div>
+          <h3 class="step-title">They sign up</h3>
+          <p class="step-body">Your friend signs up for any Spectrum Internet® plan — any speed works.</p>
         </div>
-        <div class="step-arrow">→</div>
-        <div class="step">
-          <div class="step-num">3</div>
-          <h3>Stay Active 60 Days</h3>
-          <p>They stay active for 60 days and make their first payment.</p>
+        <div class="step-connector"></div>
+        <div class="step-card">
+          <div class="step-icon">📅</div>
+          <h3 class="step-title">Stay active 60 days</h3>
+          <p class="step-body">They remain an active subscriber for 60 days and make their first payment.</p>
         </div>
-        <div class="step-arrow">→</div>
-        <div class="step">
-          <div class="step-num">4</div>
-          <h3>You Get $150</h3>
-          <p>A $150 virtual prepaid Mastercard® lands in your account. Repeat forever.</p>
+        <div class="step-connector"></div>
+        <div class="step-card">
+          <div class="step-icon">💳</div>
+          <h3 class="step-title">You earn $150</h3>
+          <p class="step-body">A $150 virtual prepaid Mastercard® is sent to you. Rinse and repeat.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- HIGHLIGHTS -->
-  <section class="highlights">
-    <div class="container highlights-grid">
-      <div class="highlight-card">
-        <span class="hi-icon">💳</span>
-        <h3>Virtual Prepaid Mastercard®</h3>
-        <p>Your reward arrives as a virtual prepaid Mastercard — spendable anywhere Mastercard is accepted online.</p>
-      </div>
-      <div class="highlight-card">
-        <span class="hi-icon">♾️</span>
-        <h3>No Referral Limit</h3>
-        <p>There is no cap on how many people you can refer. The more households you bring in, the more you earn.</p>
-      </div>
-      <div class="highlight-card">
-        <span class="hi-icon">🌐</span>
-        <h3>Any Internet Tier Qualifies</h3>
-        <p>Your referral can choose whichever Spectrum Internet® speed plan fits their household — all tiers count.</p>
-      </div>
-      <div class="highlight-card">
-        <span class="hi-icon">⏱️</span>
-        <h3>Paid Out After 60 Days</h3>
-        <p>Each referral reward is issued 60 days after activation and first payment confirmation.</p>
+  <!-- FEATURES -->
+  <section class="features-section">
+    <div class="container">
+      <p class="section-eyebrow">Why it's worth it</p>
+      <h2 class="section-heading">Everything you need to know</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-wrap feature-icon-green">💳</div>
+          <h3>Virtual Prepaid Mastercard®</h3>
+          <p>Your reward arrives as a virtual card, spendable anywhere Mastercard is accepted online.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap feature-icon-pink">♾️</div>
+          <h3>No referral limit</h3>
+          <p>Refer one person or one hundred — there is no cap on how many $150 rewards you can earn.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap feature-icon-blue">🌐</div>
+          <h3>All internet tiers qualify</h3>
+          <p>Any Spectrum Internet® speed plan counts, so your referral can pick whatever fits their household.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon-wrap feature-icon-yellow">⚡</div>
+          <h3>Fast payout</h3>
+          <p>Rewards issue automatically 60 days after activation — no manual claim or follow-up needed.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- QR + LINK SECTION -->
-  <section class="referral-section">
-    <div class="container referral-inner">
-      <div class="referral-text">
-        <h2>Ready to Earn?</h2>
-        <p>Share this link with anyone who needs home internet. Every household counts.</p>
+  <!-- CTA / QR SECTION -->
+  <section class="cta-section">
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <h2 class="cta-heading">Ready to start earning?</h2>
+        <p class="cta-body">Share this link with anyone looking for home internet. Every qualifying household puts $150 in your pocket.</p>
         <div class="link-box">
-          <a href="{{ referral_url }}" target="_blank" rel="noopener" class="referral-url">{{ referral_url }}</a>
+          <span class="link-label">Your referral link</span>
+          <a href="{{ referral_url }}" target="_blank" rel="noopener" class="link-url">{{ referral_url }}</a>
         </div>
-        <a href="{{ referral_url }}" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Sign Up via My Referral →</a>
-        <p class="referral-note">Or scan the QR code with your phone camera to open directly.</p>
+        <a href="{{ referral_url }}" target="_blank" rel="noopener" class="btn btn-cta">
+          Open referral link &rarr;
+        </a>
+        <p class="cta-or">— or scan the QR code with your phone —</p>
       </div>
-      <div class="qr-wrap">
-        <img src="{% static 'referral/qr_code.png' %}" alt="Scan QR code to use referral link" class="qr-image" />
-        <p class="qr-label">Scan to sign up</p>
+      <div class="cta-qr">
+        <div class="qr-card">
+          <img src="{% static 'referral/qr_code.png' %}" alt="Scan to use referral link" class="qr-img" />
+          <p class="qr-hint">Scan to open on mobile</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section class="faq">
+  <section class="faq-section">
     <div class="container">
-      <h2 class="section-title">Common Questions</h2>
+      <p class="section-eyebrow">Got questions?</p>
+      <h2 class="section-heading">Common questions</h2>
       <div class="faq-list">
         <details class="faq-item">
-          <summary>Who is eligible to refer?</summary>
-          <p>Eligible employees participating in the Connect + Earn program can refer new residential customers.</p>
+          <summary>Who can refer new customers?</summary>
+          <p>Eligible employees participating in the Spectrum Connect + Earn program can refer new residential customers.</p>
         </details>
         <details class="faq-item">
           <summary>What counts as a qualifying referral?</summary>
-          <p>The referred customer must sign up for any tier of Spectrum Internet®, remain active for 60 days, and make at least one payment.</p>
+          <p>The referred customer must sign up for any Spectrum Internet® tier, remain active for 60 days, and make at least one payment.</p>
         </details>
         <details class="faq-item">
-          <summary>Is there a limit on how many people I can refer?</summary>
-          <p>No — there is no limit. Every qualifying household earns you a $150 virtual prepaid Mastercard®.</p>
+          <summary>Is there a limit on referrals?</summary>
+          <p>No limit at all. Every qualifying household earns you a $150 virtual prepaid Mastercard®.</p>
         </details>
         <details class="faq-item">
-          <summary>When do I receive my reward?</summary>
-          <p>Your $150 reward is issued 60 days after the referred customer's activation and first payment.</p>
+          <summary>When do I get paid?</summary>
+          <p>Your $150 reward issues 60 days after the referred customer's activation and first payment confirmation.</p>
         </details>
         <details class="faq-item">
-          <summary>What internet speeds qualify?</summary>
-          <p>Any tier of Spectrum Internet® qualifies — whatever speed the customer chooses counts toward your reward.</p>
+          <summary>Do all internet speeds qualify?</summary>
+          <p>Yes — any Spectrum Internet® speed plan qualifies. Your referral can choose whichever tier works for them.</p>
         </details>
       </div>
     </div>
@@ -154,9 +205,11 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer-inner">
-      <p class="footer-brand">Spectrum <strong>Connect + Earn</strong></p>
-      <p class="footer-legal">Spectrum Internet® is a registered trademark of Charter Communications. Referral rewards are subject to program terms and eligibility requirements. $150 virtual prepaid Mastercard® issued after 60-day active period and first payment. No purchase necessary to participate.</p>
-      <a href="{{ referral_url }}" target="_blank" rel="noopener" class="btn btn-outline">Get Started Today →</a>
+      <p class="footer-logo">Spectrum <strong>Connect + Earn</strong></p>
+      <p class="footer-legal">
+        Spectrum Internet® is a registered trademark of Charter Communications. Referral rewards are subject to program terms and eligibility requirements. $150 virtual prepaid Mastercard® issued after 60-day active period and first payment. No purchase necessary to participate.
+      </p>
+      <a href="{{ referral_url }}" target="_blank" rel="noopener" class="btn btn-footer">Get started &rarr;</a>
     </div>
   </footer>
 
